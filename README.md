@@ -1,16 +1,13 @@
-## Hi there 👋
+# Olá, sou Arthur Lima 👋
 
-<!--
-**arthurlimahd/arthurlimahd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Trabalho com engenharia de eventos ao vivo e transmissões ao vivo na **Mais Vídeo Produtora**.
 
-Here are some ideas to get you started:
+No dia a dia de um evento, cada câmera precisa responder na hora e todas precisam ter a mesma imagem. Foi dessa rotina que nasceu o **PTZ-CCU**, um programa gratuito para controlar câmeras PTZ pela rede. Resolvi publicá-lo para ajudar também outras pessoas que usam essas câmeras e precisam disso no trabalho.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projeto
+
+- **[PTZ-CCU](https://github.com/arthurlimahd/ptz-ccu)**: controle de até 10 câmeras PTZ, com MASTER, auto-tracking, CCU e tally. Para Windows, em português.
+
+### Contato
+
+- Instagram: [@arthurlimahd](https://www.instagram.com/arthurlimahd)
