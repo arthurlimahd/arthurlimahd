@@ -2,11 +2,11 @@
 
 Trabalho com engenharia de eventos ao vivo e transmissões ao vivo na **Mais Vídeo Produtora**.
 
-No dia a dia de um evento, cada câmera precisa responder na hora e todas precisam ter a mesma imagem. Foi dessa rotina que nasceu o **PTZ-CCU**, um programa gratuito para controlar câmeras PTZ pela rede. Resolvi publicá-lo para ajudar também outras pessoas que usam essas câmeras e precisam disso no trabalho.
+No dia a dia de um evento, tudo precisa funcionar na hora. Dessa rotina surgem ideias de ferramentas que facilitam o trabalho, e é aqui que eu publico as que podem ajudar também outras pessoas da área.
 
-### Projeto
+### Projetos
 
-- **[PTZ-CCU](https://github.com/arthurlimahd/ptz-ccu)**: controle de até 10 câmeras PTZ, com MASTER, auto-tracking, CCU e tally. Para Windows, em português.
+- **[PTZ-CCU](https://github.com/arthurlimahd/ptz-ccu)**: controle de até 10 câmeras PTZ pela rede. Gratuito, para Windows, em português.
 
 ### Contato
 
